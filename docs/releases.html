@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>USBSentry releases and versions</title>
+<meta name="description" content="Every version of USBSentry, what changed, and which file to download.">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="assets/site.css?v=1.2.0">
+</head>
+<body>
+
+<header class="top">
+  <div class="in">
+    <a class="brand" href="./"><img src="images/icon.png" alt="">USBSentry</a>
+    <nav aria-label="Site">
+      <a href="./#features">Features</a>
+      <a href="./#how" class="opt">How it works</a>
+      <a href="./#install">Install</a>
+      <a href="releases.html" aria-current="page">Releases</a>
+      <a href="https://github.com/AxialForge/USBSentry">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="band">
+  <div class="in">
+    <span class="tag">Releases</span>
+    <h1>Versions of USBSentry</h1>
+    <p class="lede">What changed in each version, and which file to download.</p>
+    <div class="cta">
+      <a class="btn pri" href="https://github.com/AxialForge/USBSentry/releases/latest">Download the latest (1.2.0)</a>
+      <a class="btn line" href="https://github.com/AxialForge/USBSentry/releases">All files on GitHub</a>
+    </div>
+
+    <article class="rel" id="v1.2.0">
+      <header>
+        <h2>USBSentry 1.2.0</h2>
+        <span class="pill">Latest</span>
+        <span class="mute small">11 July 2026</span>
+      </header>
+      <p>USBSentry v1.2.0 - a big feature release.</p>
+<h3>Highlights</h3>
+<ul>
+<li><strong>Dark / light / follow-Windows theming</strong> (with a matching Windows title bar), adjustable text size, a live filter box, and centered columns.</li>
+<li><strong>Port / Drive column</strong>: see the COM port for serial boards (ESP32, Arduino, CP210x, CH340, FTDI) and the drive letter + capacity for USB storage.</li>
+<li><strong>ESP32 workflow</strong>: right-click a board to copy its COM port or a ready-made esptool flash command; double-click to copy the port.</li>
+<li><strong>Watch-a-board</strong>: get an instant "board -&gt; COM3" toast whenever a marked board reconnects.</li>
+<li><strong>Distinct USB storage alert</strong> when a flash drive is inserted (drive letter + free/total space).</li>
+<li><strong>Sound picker</strong>, <strong>hide devices</strong>, <strong>start-on-boot toggle</strong>, <strong>Quit button</strong>, and a <strong>custom app icon</strong> across window, taskbar, tray, and dialogs.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Taskbar now shows the USBSentry icon (was the default Python icon).</li>
+<li>Dark-theme borders and previously unreadable Settings text.</li>
+</ul>
+<h3>Download</h3>
+<p>Grab <strong>USBSentry-1.2.0.exe</strong> below and double-click it. No install, no Python needed.</p>
+<blockquote>
+<p>First run may show a SmartScreen notice: More info -&gt; Run anyway, or right-click -&gt; Properties -&gt; Unblock.</p>
+</blockquote>
+<p>Full details in the <a href="https://github.com/AxialForge/USBSentry/blob/main/CHANGELOG.md">changelog</a>.</p>
+      <h3>Files</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/AxialForge/USBSentry/releases/download/v1.2.0/USBSentry-1.2.0.exe">USBSentry-1.2.0.exe</a></td><td>The Windows app.</td></tr>
+</tbody></table></div>
+    </article>
+
+    <article class="rel" id="v1.1.0">
+      <header>
+        <h2>USBSentry 1.1.0</h2>
+        
+        <span class="mute small">10 July 2026</span>
+      </header>
+      <h3>What's new in v1.1.0</h3>
+<h3>🕵️ Unrecognized-device mode</h3>
+<p>Trust the devices you already own and get alerted <strong>only</strong> when an unfamiliar make/model (VID:PID) is connected. Everything plugged in at first launch is auto-trusted; right-click any device to Trust/Untrust it, or use the new <strong>Trusted devices…</strong> manager. Toggle it in Settings.</p>
+<h3>🐛 Fixes</h3>
+<ul>
+<li>Settings, event history, and the trusted-devices list now <strong>persist correctly</strong> when running the <code>.exe</code> (previously written to a temp folder and lost on exit).</li>
+</ul>
+<h3>📥 Download</h3>
+<p>Grab <strong>USBSentry-1.1.0.exe</strong> below and double-click it — no install needed.</p>
+<blockquote>
+<p>First run may show a SmartScreen notice: <strong>More info → Run anyway</strong>, or right-click the exe → <strong>Properties → Unblock</strong>.</p>
+</blockquote>
+<p>Full changelog: https://github.com/AxialForge/USBSentry/blob/main/CHANGELOG.md</p>
+      <h3>Files</h3>
+<div class="scroll"><table class="tbl"><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/AxialForge/USBSentry/releases/download/v1.1.0/USBSentry-1.1.0.exe">USBSentry-1.1.0.exe</a></td><td>The Windows app.</td></tr>
+</tbody></table></div>
+    </article>
+
+    <section>
+      <h2 style="margin-top:1.4em">Updating</h2>
+      <p>Download the new <code>.exe</code> and replace the old one. Your settings, trusted devices and history live in their own files and are kept.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="in">
+    <span>USBSentry · Apache 2.0 licence · © 2026 AxialForge</span>
+    <a href="./">Home</a>
+    <a href="https://github.com/AxialForge/USBSentry">Source code</a>
+    <a href="https://github.com/AxialForge/USBSentry/blob/main/CHANGELOG.md">Changelog</a>
+    <a href="https://github.com/AxialForge/USBSentry/issues">Report a problem</a>
+    <span class="r">This site uses no cookies, trackers or outside fonts.</span>
+  </div>
+</footer>
+</body>
+</html>
