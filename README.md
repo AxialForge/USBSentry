@@ -1,19 +1,10 @@
-<h1 align="center">USBSentry</h1>
+# USBSentry
 
-<p align="center">
-  <strong>A simple, lightweight USB peripheral monitor for Windows 11.</strong><br>
-  See every connected USB device at a glance, know the instant a new one is plugged in,
-  and read off the COM port or drive letter without opening Device Manager.
-</p>
+<img src="docs/images/icon.png" width="96" align="right" alt="USBSentry icon">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/version-1.2.0-blue" alt="Version 1.2.0">
-  <img src="https://img.shields.io/badge/platform-Windows%2011-0078D6?logo=windows&logoColor=white" alt="Windows 11">
-  <img src="https://img.shields.io/badge/python-3.13-3776AB?logo=python&logoColor=white" alt="Python 3.13">
-  <img src="https://img.shields.io/badge/license-Apache%202.0-green" alt="Apache 2.0">
-</p>
+USBSentry is **a simple, lightweight USB peripheral monitor for Windows 11**. See every connected USB device at a glance, know the instant a new one is plugged in, and read off the COM port or drive letter without opening Device Manager.
 
----
+**[Website](https://axialforge.github.io/USBSentry/)** · **[Download the latest version](https://github.com/AxialForge/USBSentry/releases/latest)** · [Releases](https://github.com/AxialForge/USBSentry/releases)
 
 ## What it does
 
