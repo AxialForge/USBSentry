@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>USBSentry: see every USB device on your Windows PC</title>
+<meta name="description" content="USBSentry is a free, open-source Windows tray app that watches the USB bus, alerts you when a new device is plugged in, and shows COM ports and drive letters at a glance.">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="assets/site.css?v=1.2.0">
+</head>
+<body>
+
+<header class="top">
+  <div class="in">
+    <a class="brand" href="./"><img src="images/icon.png" alt="">USBSentry</a>
+    <nav aria-label="Site">
+      <a href="#features">Features</a>
+      <a href="#how" class="opt">How it works</a>
+      <a href="#install">Install</a>
+      <a href="releases.html">Releases</a>
+      <a href="https://github.com/AxialForge/USBSentry">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="in">
+    <div>
+      <h1>Know what's plugged in.</h1>
+      <p class="lede">USBSentry sits in your system tray and watches the USB bus. Plug in something new and it tells you, shows its details, and logs it. COM ports for your ESP32 and Arduino boards and drive letters for flash drives are right there, without opening Device Manager.</p>
+      <div class="cta">
+        <a class="btn pri" href="https://github.com/AxialForge/USBSentry/releases/latest">Download USBSentry 1.2.0</a>
+        <a class="btn ghost" href="#install">How to install</a>
+      </div>
+      <p class="meta">Free and open source (Apache 2.0) · Windows 11 · One .exe, no install · <a href="releases.html" style="color:#fff">All versions</a></p>
+    </div>
+    <img class="heroicon" src="images/hero-icon.png" alt="USBSentry icon">
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="in">
+    <span class="tag">Features</span>
+    <h2>What USBSentry does</h2>
+    <p class="lede">Simple, honest and out of the way. It watches, it tells you, and it keeps a record.</p>
+    <div class="grid g3">
+<div class="card"><h3>Live device list</h3><p>Every connected USB device with its type, status, manufacturer and VID:PID, with a live filter box.</p></div>
+<div class="card"><h3>Port / Drive column</h3><p>The COM port for serial boards (ESP32, Arduino, CP210x, CH340, FTDI) and the drive letter and capacity for USB storage.</p></div>
+<div class="card"><h3>Alerts three ways</h3><p>A Windows toast, an in-app banner with the row highlighted, and a sound you pick. Each one can be switched on or off.</p></div>
+<div class="card"><h3>Only the unfamiliar</h3><p>Unrecognized-device mode trusts the gear you already own and only alerts when a new make and model appears.</p></div>
+<div class="card"><h3>ESP32 helpers</h3><p>Right-click a board to copy its COM port, its VID:PID, or a ready-made esptool flash command. Double-click to copy the port.</p></div>
+<div class="card"><h3>Watch a board</h3><p>Mark a device and get a "board → COM3" toast every time it reconnects, even if it's trusted.</p></div>
+<div class="card"><h3>Flash drive alerts</h3><p>A separate alert for USB storage, with its drive letter and free and total space.</p></div>
+<div class="card"><h3>Event history</h3><p>Every connect and disconnect is written to <code>history.csv</code> and can be exported anywhere.</p></div>
+<div class="card"><h3>Fits your desktop</h3><p>Dark, light or follow-Windows theme with a matching title bar, adjustable text size, and a tray icon.</p></div>
+</div>
+
+  </div>
+</section>
+
+<section class="band alt" id="how">
+  <div class="in">
+    <span class="tag">How it works</span>
+    <h2>What happens behind the scenes</h2>
+    <p class="lede">No drivers, no admin rights, no internet. Here is all of it, in plain words.</p>
+    <div class="grid g2">
+<div class="card"><h3>It asks Windows</h3><p>Every 3 seconds (you can change it in Settings) USBSentry runs Windows' own <code>Get-PnpDevice</code> command and keeps only devices on the USB bus.</p></div>
+<div class="card"><h3>It compares scans</h3><p>Each scan is compared to the last one. Anything new raises an alert; anything missing is logged as removed.</p></div>
+<div class="card"><h3>Trust by model</h3><p>Trusted devices are remembered by VID:PID in <code>known_devices.json</code>, so moving your own mouse to another port never counts as new.</p></div>
+<div class="card"><h3>Plain files</h3><p>Settings are in <code>config.json</code>, trusted devices in <code>known_devices.json</code> and the log in <code>history.csv</code>.</p></div>
+<div class="card"><h3>Nothing leaves your PC</h3><p>USBSentry makes no network connections, has no account and no analytics. This website loads no outside fonts or trackers either.</p></div>
+<div class="card"><h3>Runs in the tray</h3><p>Close the window and it keeps watching from the tray. The Quit button exits completely.</p></div>
+</div>
+
+  </div>
+</section>
+
+<section class="band" id="using">
+  <div class="in">
+    <span class="tag">Using it</span>
+    <h2>Where to find things</h2>
+    <div class="scroll">
+<table class="tbl">
+<thead><tr><th>To do this</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>See all connected devices</td><td>Open the main window</td></tr>
+<tr><td>Read a COM port or drive letter</td><td>Look at the Port / Drive column</td></tr>
+<tr><td>Filter the list</td><td>Type in the Filter box</td></tr>
+<tr><td>Trust, untrust or hide a device</td><td>Right-click it</td></tr>
+<tr><td>Copy a COM port or esptool command</td><td>Right-click a serial device</td></tr>
+<tr><td>See or edit trusted devices</td><td>Trusted devices button</td></tr>
+<tr><td>Export the event log</td><td>Export log button</td></tr>
+<tr><td>Change theme, text size, alerts, scan speed</td><td>Settings</td></tr>
+<tr><td>Exit completely</td><td>Quit button</td></tr>
+</tbody>
+</table>
+</div>
+
+  </div>
+</section>
+
+<section class="band alt" id="install">
+  <div class="in">
+    <span class="tag">Install</span>
+    <h2>Install USBSentry</h2>
+    <div class="note" role="note">
+<strong>Not code-signed yet.</strong>
+<p>The first time you run a downloaded copy, Windows SmartScreen shows "Windows protected your PC". That's an unrecognized-publisher notice, not a virus warning. Click <strong>More info</strong>, then <strong>Run anyway</strong>. Or right-click the file, choose <strong>Properties</strong>, tick <strong>Unblock</strong>. The <a href="https://github.com/AxialForge/USBSentry">source code</a> is public.</p>
+</div>
+<div class="grid g2">
+<div>
+<h3>1. Download and run</h3>
+<ol class="steps">
+  <li>Download the <code>.exe</code> from the <a href="https://github.com/AxialForge/USBSentry/releases/latest">latest release</a>.</li>
+  <li>Double-click it. There's nothing to install and no Python needed.</li>
+  <li>USBSentry opens and adds itself to the tray. Everything plugged in right now is trusted.</li>
+</ol>
+<h3>2. Start with Windows (optional)</h3>
+<ol class="steps">
+  <li>Open <strong>Settings</strong> and switch on <strong>Start on boot</strong>.</li>
+  <li>Or press <code>Win + R</code>, type <code>shell:startup</code> and drop a shortcut to the <code>.exe</code> in that folder.</li>
+</ol>
+</div>
+<div>
+<h3>Run from source</h3>
+<p>Needs Python 3 and two small packages.</p>
+<pre><code>pip install -r requirements.txt
+python usbwatch.py</code></pre>
+<p>Or double-click <code>USBSentry.bat</code>. A copy you run or build yourself never triggers SmartScreen.</p>
+<h3>Build the .exe yourself</h3>
+<pre><code>pip install pyinstaller
+python -m PyInstaller --noconsole --onefile --name &quot;USBSentry&quot; --icon &quot;assets/USBSentry.ico&quot; --add-data &quot;assets;assets&quot; --clean usbwatch.py</code></pre>
+</div>
+</div>
+
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="in">
+    <span class="tag">Questions</span>
+    <h2>Questions</h2>
+    <details><summary>Is USBSentry free?</summary><p>Yes. It's free and open source under the Apache 2.0 licence. No paid version, account or advert.</p></details>
+<details><summary>Does it need admin rights or drivers?</summary><p>No. It only reads what Windows already reports about USB devices.</p></details>
+<details><summary>Will it alert me about my own keyboard every time?</summary><p>Not in unrecognized-device mode. Everything present on first launch is trusted, and only a new make and model raises an alert.</p></details>
+<details><summary>Does it run on Windows 10?</summary><p>It's built and tested for Windows 11. It uses standard Windows commands, but Windows 10 hasn't been tested.</p></details>
+<details><summary>Where do I report a problem?</summary><p>Open an issue on <a href="https://github.com/AxialForge/USBSentry/issues">GitHub</a>.</p></details>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="in">
+    <span>USBSentry · Apache 2.0 licence · © 2026 AxialForge</span>
+    <a href="releases.html">Releases</a>
+    <a href="https://github.com/AxialForge/USBSentry">Source code</a>
+    <a href="https://github.com/AxialForge/USBSentry/blob/main/CHANGELOG.md">Changelog</a>
+    <a href="https://github.com/AxialForge/USBSentry/issues">Report a problem</a>
+    <span class="r">This site uses no cookies, trackers or outside fonts.</span>
+  </div>
+</footer>
+</body>
+</html>
